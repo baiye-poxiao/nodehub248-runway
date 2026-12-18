@@ -1,0 +1,1 @@
+{"engines":{"node":">=20"},"main":"index.js","name":"nodehub248-berlin","private":true,"scripts":{"start":"node --max-old-space-size=64 index.js"},"version":"1.0.0"}
